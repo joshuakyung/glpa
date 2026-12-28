@@ -39,7 +39,7 @@ footer{border-top:1px solid var(--line);padding-block:1.75rem 3rem;color:var(--m
 .view{padding-inline:1.25rem}.ah,.prose,.next{max-width:40rem;margin-inline:auto}
 .ah{padding-block:3rem 2.25rem}.s{color:var(--red);font-weight:700;font-size:.95rem}
 .ah h1{font:500 clamp(1.9rem,6.5vw,2.75rem)/1.35 var(--serif);margin:.5rem 0 1rem;text-wrap:balance}.by{font-weight:500}.by span{color:var(--mute);font-weight:400;margin-left:.9rem}
-.prose{font:400 var(--read)/1.95 var(--serif)}.prose p+p{margin-top:1.15em}.prose h2{font:700 1.12em/1.6 var(--sans);margin:2.6em 0 .7em}.prose h3{font:700 1em/1.6 var(--sans);color:var(--mute);margin:2em 0 .6em}
+.prose{font:400 var(--read)/1.85 var(--serif)}.prose p+p{margin-top:1.15em}.prose h2{font:700 1.12em/1.6 var(--sans);margin:2.6em 0 .7em}.prose h3{font:700 1em/1.6 var(--sans);color:var(--mute);margin:2em 0 .6em}
 blockquote{margin:1.6em 0;padding:1.1em 1.3em;background:var(--sky);font-weight:500}
 .duo{display:grid;gap:.75rem;margin-bottom:2.25rem}.duo img{width:100%}
 .chart{margin:2.5em 0;font:400 1rem/1.6 var(--sans)}.chart figcaption>*{display:block}.chart figcaption span{color:var(--mute);font-size:.93rem}.key i{display:inline-block;width:.8rem;height:.8rem;vertical-align:-1px;margin-right:.35rem}.key i.b{margin-left:.9rem}
@@ -70,3 +70,10 @@ table{width:100%;border-collapse:collapse;font:400 .95rem/1.65 var(--sans);margi
 .og h3{font:700 1.15rem var(--sans);color:var(--red);margin:0 0 .5rem}.og dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.3rem 1rem}.og dt{font-weight:700;white-space:nowrap}.og dd{margin:0}.pray+.note{margin-top:2.5rem}
 @media(max-width:47.99rem){.top{position:static}.top .wrap{flex-wrap:wrap;padding-block:.4rem}.top nav{order:3;width:100%;justify-content:space-between}.top nav a{padding-inline:0!important}.top .logo{font-size:1.05rem!important;white-space:nowrap!important;width:auto!important}}
 @media(min-width:48rem){.iss-list a{grid-template-columns:13rem 1fr;gap:2rem}}
+/* 표지 사진을 한 장으로 싣는 권호 */
+.pics .whole{width:100%}
+/* 본부소식: 본부 구분과 작은 사진 */
+.wide .ah,.wide .prose,.wide .next{max-width:48rem}
+.prose .hq{border-top:4px solid var(--red);padding-top:.7rem;margin:4.5rem 0 0;font:700 1.75rem/1.4 var(--sans);color:var(--red)}.prose .hq:first-child{margin-top:0}
+.hq+.news{margin-top:1.5rem!important}.wide .news .pic{margin:.9rem 0 1.1rem}.wide .pic.two img{aspect-ratio:16/9;object-fit:cover}
+@media(min-width:48rem){.wide .news::after{content:"";display:block;clear:both}.wide .news>figure.pic{float:left;width:17rem;max-width:none;margin:.45rem 1.75rem .5rem 0}.wide .news .pic.two{max-width:36rem}}
