@@ -77,3 +77,8 @@ table{width:100%;border-collapse:collapse;font:400 .95rem/1.65 var(--sans);margi
 .prose .hq{border-top:4px solid var(--red);padding-top:.7rem;margin:4.5rem 0 0;font:700 1.75rem/1.4 var(--sans);color:var(--red)}.prose .hq:first-child{margin-top:0}
 .hq+.news{margin-top:1.5rem!important}.wide .news .pic{margin:.9rem 0 1.1rem}.wide .pic.two img{aspect-ratio:16/9;object-fit:cover}
 @media(min-width:48rem){.wide .news::after{content:"";display:block;clear:both}.wide .news>figure.pic{float:left;width:17rem;max-width:none;margin:.45rem 1.75rem .5rem 0}.wide .news .pic.two{max-width:36rem}}
+/* 미주와 참고 자료 */
+.prose sup{font:500 .68em/0 var(--sans);vertical-align:.5em}.prose sup a{color:var(--red);text-decoration:none;padding:.5em .2em}
+.notes{margin-top:4rem;border-top:1px solid var(--line);font:400 .9rem/1.7 var(--sans);overflow-wrap:anywhere}.notes h2{font-size:1.15rem;margin:1.8rem 0 .8rem}
+.notes ol,.notes ul{margin:0;padding:0 0 0 2rem;display:grid;gap:.5rem}.notes ul{list-style:none;padding-left:1.5rem;text-indent:-1.5rem}.notes a{color:var(--red)}.notes .bk{text-decoration:none;font-size:1.25em;line-height:1;padding:.2em .3em}
+.prose sup a,.notes li{scroll-margin-top:6rem}.prose sup a:target,.notes li:target{background:#fbe9ec}
